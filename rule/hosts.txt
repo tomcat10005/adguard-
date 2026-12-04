@@ -1,6 +1,6 @@
 [xndeye Adblock List]
 ! Title: hosts.txt
-! Last Modified: 2026-12-04 20:24:16
+! Last Modified: 2026-12-05 06:56:18
 ! Homepage: https://github.com/tomcat10005/adguard-/
 ## 👇This Part Merge from: https://raw.githubusercontent.com/Goooler/1024_hosts/master/hosts
 127.0.0.1 www.chemdraw.com.cn
@@ -5290,6 +5290,7 @@
 0.0.0.0 etl.xlmc.sandai.net
 0.0.0.0 analytics3.dopool.com
 0.0.0.0 vip.70qn.com
+0.0.0.0 ad.adriver.ru
 0.0.0.0 m.sfscooter.cn
 0.0.0.0 pptv.adx.admaster.com.cn
 0.0.0.0 etl-xlmc-ssl.sandai.net
@@ -5314,6 +5315,7 @@
 0.0.0.0 v.behe.com
 0.0.0.0 4009997658.com
 0.0.0.0 ef-dongfeng.tanx.com
+0.0.0.0 ad.propellerads.com
 0.0.0.0 www.555p555p.com
 0.0.0.0 s.appjiagu.com
 0.0.0.0 re.m.taobao.com
@@ -5761,6 +5763,7 @@
 0.0.0.0 gfyoyo.adpolestar.net
 0.0.0.0 cdnpa.hyperpromote.com
 0.0.0.0 f3.souid.com
+0.0.0.0 xxlargepop.com
 0.0.0.0 www.nkscdn.com
 0.0.0.0 hzs17.cnzz.com
 0.0.0.0 cdn.tanx.com
@@ -7518,6 +7521,7 @@
 0.0.0.0 img.ads.csdn.net
 0.0.0.0 p.qlogo.cn
 0.0.0.0 sync-eu.exe.bid
+0.0.0.0 aax.amazon-adsystem.com
 0.0.0.0 market.52pk.com
 0.0.0.0 www.qumi.com
 0.0.0.0 wangdq.com
@@ -7689,6 +7693,7 @@
 0.0.0.0 ana.stg8.com
 0.0.0.0 poweredby.jads.co
 0.0.0.0 i.liadm.com
+0.0.0.0 ppoi.org
 0.0.0.0 www.abovede6.com
 0.0.0.0 ads.tripod.lycos.co.uk
 0.0.0.0 w88.go.com
@@ -8460,6 +8465,7 @@
 0.0.0.0 eo.eLevenmedia.cn
 0.0.0.0 px.qucaigg.com
 0.0.0.0 alpha.brand.sogou.com
+0.0.0.0 15.taboola.com
 0.0.0.0 js4.eastmoney.com
 0.0.0.0 update.sdk.jiguang.cn
 0.0.0.0 e.dydd.xyz
@@ -8985,6 +8991,7 @@
 0.0.0.0 e.vaxyz.com
 0.0.0.0 35baba.cn
 0.0.0.0 d6.sina.com.cn
+0.0.0.0 ad.turn.com
 0.0.0.0 l.glrcy.cn
 0.0.0.0 v1.res.log.hunantv.com
 0.0.0.0 mf.atm.youku.com
@@ -9052,6 +9059,7 @@
 0.0.0.0 w.irs03.com
 0.0.0.0 mixer.sina.cn
 0.0.0.0 vsohu.admaster.com.cn
+0.0.0.0 ads.adaptv.advertising.com
 0.0.0.0 wap.wooboo.com.cn
 0.0.0.0 vhd23.cnsanheng.cn
 0.0.0.0 mg.games.sina.com.cn
@@ -9130,6 +9138,7 @@
 0.0.0.0 pv.xcar.com.cn
 0.0.0.0 www.kejet.com
 0.0.0.0 www.dianomi.com
+0.0.0.0 a.adroll.com
 0.0.0.0 910weixin.com
 0.0.0.0 images.enet.com.cn
 0.0.0.0 cdn.atwola.com
@@ -9151,6 +9160,7 @@
 0.0.0.0 m-hayakawa.ad.dev.nend.net
 0.0.0.0 adsatt.disney.starwave.com
 0.0.0.0 beyondcompare.cc
+0.0.0.0 aax-us-east.amazon-adsystem.com
 0.0.0.0 amps.yoyi.com.cn
 0.0.0.0 dns2.oadz.com
 0.0.0.0 is.snssdk.com
@@ -10341,6 +10351,7 @@
 0.0.0.0 ads.globo.com
 0.0.0.0 cmpp.gentags.net
 0.0.0.0 js3492.yongkang6.com
+0.0.0.0 ad.mail.ru
 0.0.0.0 jy.ggweb.net
 0.0.0.0 j.xinshipu.com
 0.0.0.0 t.sj.qq.com
@@ -11223,6 +11234,7 @@
 0.0.0.0 app4.letslowbefast.life
 0.0.0.0 hakuba.janis.or.jp
 0.0.0.0 ads.pressdemo.com
+0.0.0.0 service004.adtech.fr
 0.0.0.0 vcm.oewabox.at
 0.0.0.0 foiegras-groliere.fr
 0.0.0.0 rottentomatoes.fr
@@ -11954,7 +11966,6 @@
 0.0.0.0 defpush.com
 0.0.0.0 pkia.fr
 0.0.0.0 www.spklds.com
-0.0.0.0 ad.adriver.ru
 0.0.0.0 fm3cafe.hu
 0.0.0.0 ldsfch.112.2o7.net
 0.0.0.0 tmstoyota.112.2o7.net
@@ -12006,7 +12017,6 @@
 0.0.0.0 e-2dj6wflioldzoco.stats.esomniture.com
 0.0.0.0 gpaper174.112.2o7.net
 0.0.0.0 images.directtrack.com
-0.0.0.0 ad.propellerads.com
 0.0.0.0 bbcdn.delivery.reklamz.com
 0.0.0.0 mx.adserver.yahoo.com
 0.0.0.0 track.msadcenter.zzv.com
@@ -12182,6 +12192,7 @@
 0.0.0.0 ad.jamba.net
 0.0.0.0 ads.nicovideo.jp
 0.0.0.0 needadvertising.com
+0.0.0.0 service004.adtech.us
 0.0.0.0 207-87-18-203.wsmg.digex.net
 0.0.0.0 metrics.target.com
 0.0.0.0 kingdom-news.com
@@ -12747,7 +12758,6 @@
 0.0.0.0 2.jump.shinyalto.pro
 0.0.0.0 adcontent.gamespy.com
 0.0.0.0 adserv007.adtech.us
-0.0.0.0 xxlargepop.com
 0.0.0.0 www.shrimahaveercollege.com
 0.0.0.0 abourselfi.com
 0.0.0.0 e-2dj6wfk4gkcpiep.stats.esomniture.com
@@ -13084,6 +13094,7 @@
 0.0.0.0 egyazegyben.com
 0.0.0.0 delivery.adnuntius.com
 0.0.0.0 scnet.tv
+0.0.0.0 services1.adtech.fr
 0.0.0.0 vinoscout.fr
 0.0.0.0 ws24.crypto-loot.com
 0.0.0.0 aax-cpm.amazon-adsystem.com
@@ -13519,6 +13530,7 @@
 0.0.0.0 needlepoint.fr
 0.0.0.0 www.thecollectiverd.com
 0.0.0.0 adserver.twitpic.com
+0.0.0.0 service00x.adtech.us
 0.0.0.0 oasc05050.247realmedia.com
 0.0.0.0 normalseason.com
 0.0.0.0 tradeexchanging.com
@@ -13636,6 +13648,7 @@
 0.0.0.0 data-failover.eroadvertising.com
 0.0.0.0 adverterenbijsbs.nl
 0.0.0.0 news-389767-mshome.com
+0.0.0.0 service00x.adtech.fr
 0.0.0.0 gpaper110.112.2o7.net
 0.0.0.0 expired-antiviruses.com
 0.0.0.0 www.pinbroksup.com
@@ -14956,6 +14969,7 @@
 0.0.0.0 www.gpolitico.com
 0.0.0.0 ad8.adfarm1.adition.com
 0.0.0.0 media.liquidus.net
+0.0.0.0 service002.adtech.us
 0.0.0.0 et-mycostcorewards.info
 0.0.0.0 lepoinf.fr
 0.0.0.0 e-2dj6wfkiakdjgcp.stats.esomniture.com
@@ -15559,7 +15573,6 @@
 0.0.0.0 phorm.co.uk
 0.0.0.0 techreview.112.2o7.net
 0.0.0.0 adserver.pressboard.ca
-0.0.0.0 aax.amazon-adsystem.com
 0.0.0.0 kilomniadst.info
 0.0.0.0 legrando.fr
 0.0.0.0 ads214.console.adtarget.com.tr
@@ -15613,6 +15626,7 @@
 0.0.0.0 ns1.multi.net.pk
 0.0.0.0 net-protector.com
 0.0.0.0 ad.doganburda.com
+0.0.0.0 service003.adtech.fr
 0.0.0.0 link4win.net
 0.0.0.0 rightstats.com
 0.0.0.0 campus-forprof.fr
@@ -15839,7 +15853,6 @@
 0.0.0.0 angeldonationblog.com
 0.0.0.0 qqlogo.qq.com
 0.0.0.0 ad10digital.checkm8.com
-0.0.0.0 ppoi.org
 0.0.0.0 ads.veoh.com
 0.0.0.0 tynt.com
 0.0.0.0 www.exoticainmotion.com
@@ -15904,6 +15917,7 @@
 0.0.0.0 admarkt.marktplaats.nl
 0.0.0.0 eyestoip.com
 0.0.0.0 www.ultimatecounter.com
+0.0.0.0 service003.adtech.us
 0.0.0.0 c.br.msn.com
 0.0.0.0 solamor.com
 0.0.0.0 www.e-transfer-cra.com
@@ -16246,6 +16260,7 @@
 0.0.0.0 820.joomsearch.com
 0.0.0.0 ads.aerserv.com
 0.0.0.0 ads.jossip.com
+0.0.0.0 services.adtech.us
 0.0.0.0 www.digitalcoachpro.name
 0.0.0.0 ad1.bannerbank.ru
 0.0.0.0 www.ferreteriamaracopa.com
@@ -16595,6 +16610,7 @@
 0.0.0.0 banki.onet.pl
 0.0.0.0 lmadvertising.engine.adglare.net
 0.0.0.0 c.gr.msn.com
+0.0.0.0 services.adtech.fr
 0.0.0.0 api.behavioralengine.com
 0.0.0.0 puppylover.fr
 0.0.0.0 boldconclusion.com
@@ -17062,7 +17078,6 @@
 0.0.0.0 images3.linkwithin.com
 0.0.0.0 giles.uk.net
 0.0.0.0 cdn.zarget.com
-0.0.0.0 15.taboola.com
 0.0.0.0 pubimgs.sapo.pt
 0.0.0.0 bulldog.122.2o7.net
 0.0.0.0 laxnws.112.2o7.net
@@ -17898,7 +17913,6 @@
 0.0.0.0 media.betburdaaffiliates.com
 0.0.0.0 jdownloader.fr
 0.0.0.0 longrich.fr
-0.0.0.0 ad.turn.com
 0.0.0.0 media.trafficfactory.biz
 0.0.0.0 traffic.adwitty.com
 0.0.0.0 casino770.com
@@ -18002,7 +18016,6 @@
 0.0.0.0 ipacc1.adtech.us
 0.0.0.0 c.seznam.cz
 0.0.0.0 passpport.com
-0.0.0.0 ads.adaptv.advertising.com
 0.0.0.0 pier-import.fr
 0.0.0.0 www.digisubmission.com
 0.0.0.0 guidelon.fr
@@ -18084,7 +18097,6 @@
 0.0.0.0 mycaal.fr
 0.0.0.0 mdamarillo.112.2o7.net
 0.0.0.0 pmelon.com
-0.0.0.0 a.adroll.com
 0.0.0.0 nmanchorage.112.2o7.net
 0.0.0.0 ecs1.engageya.com
 0.0.0.0 www.nedstat.com
@@ -18119,7 +18131,6 @@
 0.0.0.0 adserver9.contextad.com
 0.0.0.0 jitmj4.122.2o7.net
 0.0.0.0 doors.co.kr
-0.0.0.0 aax-us-east.amazon-adsystem.com
 0.0.0.0 www.tvccpt.com
 0.0.0.0 computerworldcom.112.2o7.net
 0.0.0.0 ads.almasdarnews.com
@@ -18820,6 +18831,7 @@
 0.0.0.0 c.adroll.com
 0.0.0.0 hmizat.co
 0.0.0.0 new-vid-zone-1.blogspot.com.au
+0.0.0.0 servicer.mgid.com
 0.0.0.0 shop.skin-safety.com
 0.0.0.0 rpc-php.trafficfactory.biz
 0.0.0.0 cdn-gl.imrworldwide.com
@@ -20017,7 +20029,6 @@
 0.0.0.0 modlily.net
 0.0.0.0 code.adtlgc.com
 0.0.0.0 ads.mefeedia.com
-0.0.0.0 ad.mail.ru
 0.0.0.0 sb4.shble.com
 0.0.0.0 jgen30.cjt1.net
 0.0.0.0 moneybot.net
@@ -21111,7 +21122,6 @@
 0.0.0.0 www.postmasterdirect.com
 0.0.0.0 www13.glam.com
 0.0.0.0 www.claimfreerewards.com
-0.0.0.0 service00x.adtech.fr
 0.0.0.0 www.widgetbucks.com
 0.0.0.0 oasc03012.247realmedia.com
 0.0.0.0 smitt.nl
@@ -21214,7 +21224,6 @@
 0.0.0.0 oas.sciencemag.org
 0.0.0.0 www.expoteam.net
 0.0.0.0 www.christianbusinessadvertising.com
-0.0.0.0 service004.adtech.fr
 0.0.0.0 oascentral.comics.com
 0.0.0.0 nf.5.p2l.info
 0.0.0.0 traffictraders.com
@@ -21223,7 +21232,6 @@
 0.0.0.0 tradelax.com
 0.0.0.0 usadmm-ds.dotomi.com
 0.0.0.0 www.plasmatv4free.com
-0.0.0.0 services.adtech.us
 0.0.0.0 www.sexsponsors.com
 0.0.0.0 www.datoben.waw.pl
 0.0.0.0 www.peterfishwick.free-online.co.uk
@@ -21275,7 +21283,6 @@
 0.0.0.0 www.videomediagroep.nl
 0.0.0.0 w11.hitbox.com
 0.0.0.0 tracker.awr.im
-0.0.0.0 servicer.mgid.com
 0.0.0.0 socom.es
 0.0.0.0 www.servedby-buysellads.com
 0.0.0.0 v.extreme-dm.com
@@ -21623,7 +21630,6 @@
 0.0.0.0 sh2070.evanzo-server.de
 0.0.0.0 oascentral.clearchannel.com
 0.0.0.0 www.websitepromoten.be
-0.0.0.0 services.adtech.fr
 0.0.0.0 www.freeipoduk.co.uk
 0.0.0.0 tsbm.ch
 0.0.0.0 vidroll.ru
@@ -22310,7 +22316,6 @@
 0.0.0.0 wwa.hitbox.com
 0.0.0.0 srv.bebi.com
 0.0.0.0 unser-en.de
-0.0.0.0 service004.adtech.us
 0.0.0.0 tororango.com
 0.0.0.0 ads.hitbox.com
 0.0.0.0 www.myfreedinner.com
@@ -22600,7 +22605,6 @@
 0.0.0.0 te.thestar.ca
 0.0.0.0 www.taboola.com
 0.0.0.0 cyberscat.com
-0.0.0.0 service002.adtech.us
 0.0.0.0 ssp.adplus.co.id
 0.0.0.0 www35jm.glam.com
 0.0.0.0 track.omgpl.com
@@ -23322,7 +23326,6 @@
 0.0.0.0 www.freespinwinner.win
 0.0.0.0 online-pharmacy-online.blogspot.com
 0.0.0.0 wellbutrin.1.p2l.info
-0.0.0.0 services1.adtech.fr
 0.0.0.0 w19.hitbox.com
 0.0.0.0 www.konversation.com
 0.0.0.0 www.sourmath.com
@@ -23372,7 +23375,6 @@
 0.0.0.0 te.sfgate.com
 0.0.0.0 www.mjonkers.nl
 0.0.0.0 retin-a.1.p2l.info
-0.0.0.0 service003.adtech.fr
 0.0.0.0 www.smichovbike.cz
 0.0.0.0 mrtg.hitbox.com
 0.0.0.0 www.skattabrain.com
@@ -23717,7 +23719,6 @@
 0.0.0.0 creampie.afdss.info
 0.0.0.0 wdm29.com
 0.0.0.0 buy-xanax.aztecaonline.net
-0.0.0.0 service003.adtech.us
 0.0.0.0 spaces.slimspots.com
 0.0.0.0 showadsak.pubmatic.com
 0.0.0.0 stage102.hitbox.com
@@ -23845,7 +23846,6 @@
 0.0.0.0 www.zentastic.com
 0.0.0.0 x-album.net
 0.0.0.0 valium.hut1.ru
-0.0.0.0 service00x.adtech.us
 0.0.0.0 www.truentertainment.net
 0.0.0.0 www.bicoinsprofit.com
 0.0.0.0 www.freecamerasource.com
@@ -23902,46 +23902,46 @@
 0.0.0.0 www.tao123.com
 0.0.0.0 www.coinzilla.io
 ## 👇This Part Merge from:  https://raw.hellogithub.com/hosts
-185.199.109.105               github.blog
-140.82.113.26                 live.github.com
-185.199.109.133               media.githubusercontent.com
-140.82.112.26                 alive.github.com
-185.199.109.133               favicons.githubusercontent.com
-140.82.112.21                 api.individual.githubcopilot.com
-16.15.212.18                  github-cloud.s3.amazonaws.com
-185.199.109.133               avatars2.githubusercontent.com
-185.199.109.133               avatars1.githubusercontent.com
-185.199.109.133               camo.githubusercontent.com
-140.82.114.22                 collector.github.com
-57.155.223.240                github.com
-140.82.113.17                 github.community
-185.199.109.133               github.map.fastly.net
+140.82.114.21                 central.github.com
+16.15.228.233                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+20.205.243.165                codeload.github.com
+185.199.111.133               avatars5.githubusercontent.com
+185.199.111.133               github.map.fastly.net
+16.15.253.158                 github-cloud.s3.amazonaws.com
+16.15.229.95                  github-com.s3.amazonaws.com
+185.199.111.133               raw.githubusercontent.com
+140.82.114.18                 github.community
+150.171.110.100               vscode.dev
+185.199.111.133               camo.githubusercontent.com
+140.82.112.22                 collector.github.com
+185.199.111.133               favicons.githubusercontent.com
+185.199.111.133               avatars0.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.109.133               avatars0.githubusercontent.com
-16.15.252.220                 github-production-release-asset-2e65be.s3.amazonaws.com
-185.199.109.133               user-images.githubusercontent.com
-185.199.109.133               objects.githubusercontent.com
-185.199.109.133               avatars5.githubusercontent.com
+140.82.114.25                 live.github.com
+185.199.111.133               avatars1.githubusercontent.com
+140.82.112.22                 api.individual.githubcopilot.com
+185.199.111.215               github.githubassets.com
 20.205.243.168                api.github.com
-54.231.131.66                 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.182.106.194                github-production-user-asset-6210df.s3.amazonaws.com
-185.199.109.133               private-user-images.githubusercontent.com
-185.199.110.215               github.githubassets.com
-140.82.113.22                 central.github.com
+185.199.111.133               avatars3.githubusercontent.com
 185.199.111.153               githubstatus.com
-150.171.110.107               vscode.dev
-185.199.109.133               avatars.githubusercontent.com
-185.199.109.133               desktop.githubusercontent.com
-185.199.109.133               avatars4.githubusercontent.com
-185.199.109.133               raw.githubusercontent.com
-20.6.7.17                     gist.github.com
-185.199.109.133               cloud.githubusercontent.com
-16.15.228.122                 github-com.s3.amazonaws.com
-57.155.223.241                codeload.github.com
-185.199.109.133               avatars3.githubusercontent.com
+185.199.111.133               media.githubusercontent.com
+185.199.111.133               private-user-images.githubusercontent.com
+185.199.111.133               desktop.githubusercontent.com
+57.155.223.240                gist.github.com
+185.199.111.133               avatars.githubusercontent.com
+140.82.113.25                 alive.github.com
+185.199.111.133               objects.githubusercontent.com
+185.199.111.133               avatars2.githubusercontent.com
+20.247.166.64                 github.com
+140.82.114.21                 education.github.com
+185.199.111.133               avatars4.githubusercontent.com
+185.199.111.133               cloud.githubusercontent.com
+16.15.252.108                 github-production-user-asset-6210df.s3.amazonaws.com
+146.75.45.194                 github.global.ssl.fastly.net
+185.199.110.105               github.blog
 185.199.111.153               github.io
-140.82.114.22                 education.github.com
-140.248.129.194               github.global.ssl.fastly.net
+185.199.111.133               user-images.githubusercontent.com
+16.15.199.157                 github-production-release-asset-2e65be.s3.amazonaws.com
 ## 👇This Part Merge from: https://adaway.org/hosts.txt
 127.0.0.1 app-lon06.marketo.com
 127.0.0.1 cf.adxcel.com
