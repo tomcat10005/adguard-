@@ -1,6 +1,6 @@
 [xndeye Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-15 12:19:18
+! Last Modified: 2026-12-16 11:22:50
 ! Homepage: https://github.com/tomcat10005/adguard-/
 ## 👇This Part Merge from: https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt
 ||yandex.avito.www.
@@ -10,6 +10,65 @@
 ||avito.avito.www.avito.
 ||avito.avito.avito.
 ||yandex.pay.avito.
+## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
+||get-me-wow.
+## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
+||valentine.xhamster.*^
+||teleriumads-*.netdna-ssl.com^
+||rgfftupf.
+||counter*.stat.ovh^
+||ad*.on.cc^
+||ads.livetv*.me^
+||advert*.livesportmedia.eu^
+||iphone-caviar.ru*entranceId
+||bondzgi*.
+||prebid-*.rubiconproject.com^
+||hostingcloud.*.wasm^
+||medialand.
+||tw-726620180914.*.run.app^
+||v.tzbox*.xyz^
+||www.fuze-sea*.xyz^
+||popuptraf.
+||vst.videolink.
+||poshalim.
+||clk.rtpdn*.com^
+||flipflapflo.
+||gonews*.net^
+||real*traf.ru^
+||s*.skencituer.com^
+||advertising.civitai.
+||orbit*.lun.ua^
+||reachableads-av.*.amazonaws.com^
+||popupclick.
+||putrr*.com^
+||alishop*.ru^
+||pijama.*.elasticbeanstalk.com^
+||q*-publick.club^
+||letssex.
+||ad-host-backup-*.aliyuncs.com^
+||minitds-*.info^
+||pop-under.
+||adserver1.
+||linkexchange.
+||block.s*block.com^
+||rtb-*.anysex.com^
+||pop-parad.
+||www.fuze-hill*.xyz^
+||mediacontext.
+||broredir*s.site^
+||admulti.
+||goodadvert.
+||popunder.
+||cdn*.swaxis.com^
+||mf*.advantage.as^
+||icq-window.
+||buzzer.xhamster*
+||icqwindow.
+||rb*.design.ru^
+||st-n.ads*-adnow.com^
+||fxhpaoxqyajvmdg.
+||zbb.bbb.*.pics^
+||poptraf.
 ## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/banbendalao/ADgk@master/ADgk.txt
 ||adx.
 ||adx-
@@ -82,54 +141,6 @@ advertisers.js|
 ||advertise.
 ||ap*.pl520.com^
 ||tracker*.qcloud.com^
-## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-||reachableads-av.*.amazonaws.com^
-||putrr*.com^
-||alishop*.ru^
-||pijama.*.elasticbeanstalk.com^
-||valentine.xhamster.*^
-||q*-publick.club^
-||letssex.
-||ad-host-backup-*.aliyuncs.com^
-||teleriumads-*.netdna-ssl.com^
-||minitds-*.info^
-||rgfftupf.
-||counter*.stat.ovh^
-||ad*.on.cc^
-||adserver1.
-||ads.livetv*.me^
-||advert*.livesportmedia.eu^
-||iphone-caviar.ru*entranceId
-||linkexchange.
-||block.s*block.com^
-||bondzgi*.
-||rtb-*.anysex.com^
-||prebid-*.rubiconproject.com^
-||hostingcloud.*.wasm^
-||medialand.
-||tw-726620180914.*.run.app^
-||www.fuze-hill*.xyz^
-||mediacontext.
-||broredir*s.site^
-||v.tzbox*.xyz^
-||admulti.
-||www.fuze-sea*.xyz^
-||goodadvert.
-||vst.videolink.
-||cdn*.swaxis.com^
-||clk.rtpdn*.com^
-||mf*.advantage.as^
-||flipflapflo.
-||gonews*.net^
-||icq-window.
-||buzzer.xhamster*
-||icqwindow.
-||st-n.ads*-adnow.com^
-||fxhpaoxqyajvmdg.
-||s*.skencituer.com^
-||zbb.bbb.*.pics^
-||advertising.civitai.
-||orbit*.lun.ua^
 ## 👇This Part Merge from: https://anti-ad.net/easylist.txt
 ||da.hornbach.*^
 ||admob.*^
@@ -203,6 +214,7 @@ advertisers.js|
 ||analytics-rollout-*.amazonaws.com^
 ||analytics.chophim.
 ||eflbundles.*.com.tr^
+||datacollect*.abtasty.com^
 ||log-v*-boot.capcutapi.com^
 ||mon-*.lemon8-app.us^
 ||mon-*.lemon8-app.com^
@@ -217,7 +229,6 @@ advertisers.js|
 ||stats.zone-telechargement.
 ||adapi*.boomplaymusic.com^
 ||staging-*.ispot.tv^
-||real*traf.ru^
 ||mon*.tiktokv.us^
 ||mtag-*.wedevs.com^
 ||underclick.
@@ -233,6 +244,7 @@ advertisers.js|
 ||customerevents.us-east-*.internal.dradis.netflix.com^
 ||ce-global-track-*.amazonaws.com^
 ||banner*.kinogo.by^
+||device-metrics-us*.amazon.com^
 ||events.*.oci.oraclecloud.com^
 ||ana*.inews24.com^
 ||cnt.nuvid.
@@ -240,9 +252,9 @@ advertisers.js|
 ||stw.zone-telechargement.
 ||api*.bidmachine.io^
 ||servo-report.dvdfab.
-||pop-under.
 ||adserver.*.yahoodns.net^
 ||c*hit.zerkalo.io^
+||events-api*.outfit7.com^
 ||client.rum.*.amazonaws.com^
 ||sgtm.fairmont.
 ||web-visor.
@@ -261,13 +273,13 @@ advertisers.js|
 ||log.api-maps.yandex.
 ||clickstream-*.homedepot.com^
 ||sw.vidmoly.
-||rb*.design.ru^
 ||analyzer*.fc2.com^
 ||adcs-*.myappsget.com^
 ||mssdk*.capcutapi.com^
 ||cnt.winporn.
 ||ads*.textra.me^
 ||bar*.shinobi.jp^
+||cs*.mp3bars.com^
 ||h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net^
 ||tracking-v*.a.run.app^
 ||collector.hamsterix.
@@ -292,13 +304,12 @@ advertisers.js|
 ||analytics.vgtimes.
 ||ubt.tracking.shopee.
 ||cnt.proporn.
-||popuptraf.
 ||ad-*.appacc.dbankedge.cn^
 ||events-*.op.hicloud.com^
 ||cnt.tubeon.
 ||videoclik.
 ||faro.civitai.
-||poshalim.
+||events*.cre.ma^
 ||adx-*.dbankedge.cn^
 ||banner.*.tccapis.com^
 ||data-track*.yingxiong.com^
@@ -309,7 +320,6 @@ advertisers.js|
 ||pixel.archive.
 ||stlog*-local.kakao.com^
 ||hba*.hepsiburada.com^
-||popupclick.
 ||adx-*.op.dbankcloud.com.edgekey.net^
 ||dw-informer-*.newsru.com^
 ||ad*.zonaplus.tv^
@@ -329,30 +339,27 @@ advertisers.js|
 ||analytics-v*.eip.telegraph.co.uk^
 ||countly-
 ||telemetry.*.oci.oraclecloud.com^
+||counter*-yadro*-ru.unblocked.lol^
 ||countly.
 ||event.*.shoplive.cloud^
 ||backstory.ebay.
-||pop-parad.
 ||adx-*.dbankcloud.
 ||mediate-ios-*.hyprmx.com^
 ||ir-new-cdn-eu-west-*-hb.rayjump.com^
 ||videoclick.
 ||spa-tracker*.spapi.io^
+||eum*.instana.io^
 ||ads*-normal-lq.zijieapi.com^
 ||mobiadvert*.livesportmedia.eu^
 ||logging.*.oci.oraclecloud.com^
-||popunder.
 ||analytics.dulo.
 ||ads-dmp-collect.*.karrotmarket.com^
 ||rotator.
 ||button.blogs.yandex.
 ||collector.xhamster*.
-||poptraf.
 ||servo-report.keepstreams.*^
 ||analytics.*.sky.com^
 ||touch.yesim.
-## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
-||get-me-wow.
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
 ||host*.nti.nl^
 ||clickhouse-collector.*.prod.plat.agency^
@@ -380,7 +387,6 @@ advertisers.js|
 ||log*-normal-*.tiktokv.com
 ||api-*.hismarttv.com^
 ||admob-app-id-*.firebaseio.com^
-||datacollect*.abtasty.com^
 ||mssdk*.zijieapi.com^
 ||trace-*.hungrypanda.co^
 ||browser-intake-*-datadoghq.com^
@@ -407,7 +413,6 @@ advertisers.js|
 ||pixel*.adswizz.com
 ||ali-bj-pcdn-*.biliapi.net^
 ||ulog.*.ksapisrv.com^
-||device-metrics-us*.amazon.com^
 ||suite*.linximpulse.net^
 ||trk*.vidible.tv^
 ||t*.playdigo.live^
@@ -417,7 +422,6 @@ advertisers.js|
 ||tnc16-*.hypic.com^
 ||talpa-analytics.
 ||mcs-va-*.tiktokv.com^
-||events-api*.outfit7.com^
 ||mon-*.tiktokv.com^
 ||pixelapi-*.cs.mysamba.tv^
 ||mon*-*.tiktokv.com^
@@ -444,7 +448,6 @@ advertisers.js|
 ||logs*.smithsonian.museum^
 ||t*.zcvh.net^
 ||ulog*.kwai-pro.com^
-||cs*.mp3bars.com^
 ||ecommerce-events*.adscale.com^
 ||counter*.freecounter.ovh^
 ||cdn-*.gravityfield.ai^
@@ -473,7 +476,6 @@ advertisers.js|
 ||fp-*it*.fengkongcloud.com^
 ||host*.rvshare.com^
 ||ulog*.kwaipros.com^
-||events*.cre.ma^
 ||logs-*.rebxgame.com^
 ||geoloc*.geostats.ovh^
 ||ssp*.rtb.beeline.ru^
@@ -498,12 +500,10 @@ advertisers.js|
 ||geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com^
 ||tracking-*.trnox.com^
 ||mcs.*.tiktok.com^
-||counter*-yadro*-ru.unblocked.lol^
 ||auth-*.hismarttv.com^
 ||snowplow-collector.
 ||gbxreport-*.wf.com^
 ||batchlogging*-eu.truecaller.com^
-||eum*.instana.io^
 ||report.*.gbqofs.io^
 ||tnc16-*.byteoversea.com^
 ||parkdomainreal*.site^
@@ -519,6 +519,15 @@ advertisers.js|
 ||v*.sitecounter.site^
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
 ||tccd.douglas.
+## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
+|load.ss.
+|load.sst.
+||thegreatesthits.
+|load.sgtm.
+|load.gtm.
+## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
+||gamenguide.com*adbk
+||itechpost.com*adbk
 ## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
 ||158.247.208.
 ||util-*.simply-hentai.com^
@@ -528,12 +537,6 @@ advertisers.js|
 ||allsportsflix.
 |167.206.10.148^
 ||23.109.87.
-## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-|load.ss.
-|load.sst.
-||thegreatesthits.
-|load.sgtm.
-|load.gtm.
 ## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
 ||sax*.sina.
 ||zhizhizhizhi.oss-*.aliyuncs.com^
@@ -562,23 +565,65 @@ advertisers.js|
 ||union*.365inews.com^
 ||ysdm*.ys137.com.cn^
 %2Fevent.gif%3F
-## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
+## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
 ||bc.geocities.
+||ad*.thisisgame.com^
 ||collector-*.luigisbox.com^
+||ad*.wisenut.co.kr^
+||adservice.google.co.*
 ||stats-*.p2pnow.ru^
+||ad*.tmgrup.com.tr^
+||tracking*.euroads.fi^
+||get*bannerads-6egeg2u34q-du.a.run.app^
+||mcdp-*.outbrain.com^
+||stats2.*.fdnames.com^
+||tracker.twenga.
+||ad.*.doubleclick.net^
+||ad*.bilgin.pro^
+||aff*.kolektiva.net^
+||basvformu*.xyz^
+||iad-*.braze.com^
+||adimg*.search.naver.net^
+||pangolin*.sgsnssdk.com^
+||cdn-adn-*.rayjump.com^
+||ads-*.v.ssp.yahoo.com^
+||log-*.previewnetworks.com^
+||partner.superbahisaffiliates*.com^
+||1024wanzhai.
+## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
+||mobileanalytics.*.amazonaws.com^
+||ad*.gyaloglo.hu^
+||log-*.epicdn.me^
+||adverticum.*.hu^
+analytics-*.aasaam.com
+||admicro*.vcmedia.vn^
+||metric*.rediff.com^
+||piwik.*.vn^
+||logger-*.dailymotion.com^
+||tracking.olx.
+||advert*.ultraweb.hu^
+||as*.prog.hu^
+||mautic.*.vn^
+||dualstack.adbert-web-lbs-*.elb.amazonaws.com^
+||quangcao-*.epicdn.me^
+||rehs.*.hu^
+||s*.adduplex.com^
+||track.zalando.
+||ad*.mellesleg.hu^
+||matomo.*.vn^
+||etargetnet.*.hu^
+||log-*.zadn.vn^
+||t.delfi.
+||sher.*.hu^
+## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
+||df.infra.sz.shopee.
 ||ubta.tracking.shopee.
 ||ub.galaxus.
 ||faro-collector-*.grafana-ops.net^
 ||sst.carwow.
-||mcdp-*.outbrain.com^
-||stats2.*.fdnames.com^
-||tracker.twenga.
-||fb_servpub-a.akamaihd.net^
-||aff*.kolektiva.net^
-||df.infra.sz.shopee.
-||log-*.previewnetworks.com^
 ||aviasales.*-analytics.
 ||analytics.ticketmaster.
+||fb_servpub-a.akamaihd.net^
 ||df.infra.shopee.
 ## 👇This Part Merge from: https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad-pc.txt
 ||stw.extreme-down.
@@ -591,53 +636,11 @@ advertisers.js|
 ||stats*.credit-cooperatif.coop^
 ||acookie.*.gif?
 ||sta.wawacity.
-## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-||ad*.thisisgame.com^
-||log-*.epicdn.me^
-||ad*.wisenut.co.kr^
-||adservice.google.co.*
-||admicro*.vcmedia.vn^
-||ad*.tmgrup.com.tr^
-||piwik.*.vn^
-||tracking*.euroads.fi^
-||get*bannerads-6egeg2u34q-du.a.run.app^
-||mautic.*.vn^
-||quangcao-*.epicdn.me^
-||ad.*.doubleclick.net^
-||ad*.bilgin.pro^
-||basvformu*.xyz^
-||iad-*.braze.com^
-||adimg*.search.naver.net^
-||pangolin*.sgsnssdk.com^
-||cdn-adn-*.rayjump.com^
-||matomo.*.vn^
-||ads-*.v.ssp.yahoo.com^
-||log-*.zadn.vn^
-||partner.superbahisaffiliates*.com^
-||1024wanzhai.
-## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-||mobileanalytics.*.amazonaws.com^
-||ad*.gyaloglo.hu^
-||adverticum.*.hu^
-analytics-*.aasaam.com
-||metric*.rediff.com^
-||logger-*.dailymotion.com^
-||tracking.olx.
-||advert*.ultraweb.hu^
-||as*.prog.hu^
-||dualstack.adbert-web-lbs-*.elb.amazonaws.com^
-||rehs.*.hu^
-||s*.adduplex.com^
-||track.zalando.
-||ad*.mellesleg.hu^
-||etargetnet.*.hu^
-||t.delfi.
-||sher.*.hu^
-## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
-||gamenguide.com*adbk
-||itechpost.com*adbk
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
 Banner468x60
+## 👇This Part Merge from: https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt
+728x90.jpg|
+||chat*-ce.chatdealer.jp^
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
 ||fapnado.*.php|
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
@@ -649,13 +652,10 @@ rgmechanicsgames.com*VPN.exe
 ## 👇This Part Merge from: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt
 ||ads*.opensubtitles.org^
 @@||cdn*.porn300.com^
-## 👇This Part Merge from: https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt
-728x90.jpg|
-## 👇This Part Merge from: https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt
-||widgets.*.webengage.com^
-||chat*-ce.chatdealer.jp^
 ## 👇This Part Merge from: https://nsfw.oisd.nl/
 ||adult^
+## 👇This Part Merge from: https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt
+||widgets.*.webengage.com^
 ## 👇This Part Merge from: https://nsfw.oisd.nl/
 ||porn^
 ## 👇This Part Merge from: https://nsfw.oisd.nl/
